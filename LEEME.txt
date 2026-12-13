@@ -1,0 +1,13 @@
+PÀGINA PROVISIONAL — LA MÀGIA DE JANOT
+
+Contingut:
+- index.html: pàgina provisional.
+- assets/logo-la-magia-de-janot.png: imatge original del logotip.
+
+Disseny:
+- Fons negre.
+- Text blanc: «Esteu preparats?» i «MOLT AVIAT».
+- Separador vermell entre les dues frases.
+- Logotip original a sota, una mica més gran i sense modificar.
+
+Per provar-la, descomprimiu el ZIP i obriu index.html amb el navegador.
